@@ -1,6 +1,7 @@
 # Hi, I'm Kerollos Zaher 👋
 
 **Senior Frontend Engineer** · Cairo, Egypt
+
 I build fast, scalable web apps with React, Next.js and TypeScript: enterprise SaaS, real estate platforms, eCommerce and admin dashboards. Arabic-first and right-to-left interfaces are part of my daily work.
 
 ## Experience
@@ -21,13 +22,6 @@ I build fast, scalable web apps with React, Next.js and TypeScript: enterprise S
 ## Featured project
 
 **[Dosly](https://github.com/kerollos0/dosly-showcase)** is a multi-tenant SaaS for marketing agencies that I designed and built alone: shared inbox across WhatsApp, Messenger and Instagram, post calendar with client approval, client portal and admin console. The source is private, so the repo is a case study with architecture notes, screenshots and code excerpts.
-
-## Live work
-
-- [AraGeek](https://www.arageek.com/): Arabic digital magazine, Next.js, Chakra UI, WordPress blocks
-- [Mernan](https://mernantech.com/): freelancer and client marketplace with dashboards
-- [Alhariri](https://alhariri-mobel.de/): furniture eCommerce with a secure checkout
-- [UNIEX](https://uniex.tech/): platform for exploring universities and programs
 
 ## Skills
 
