@@ -1,26 +1,30 @@
-<h1 align="center">Hi 👋, I'm Kerollos Zaher</h1>
-<h3 align="center">Frontend Developer</h3>
+# Hi, I'm Kerollos Zaher 👋
 
-<p align="left"> <a href="https://twitter.com/kerozaher_" target="blank"><img src="https://img.shields.io/twitter/follow/kerozaher_?logo=twitter&style=for-the-badge" alt="kerozaher_" /></a> </p>
+**Senior Frontend Developer** at EpicMetry, based in Cairo, Egypt.
+I build fast, accessible, right-to-left-ready web apps with React and Next.js, and I can take a product from the first screen to the API behind it.
 
-- 💬 Ask me about **React**
+## What I'm working on
 
-- 📫 How to reach me **kerollos.zaher@gmail.com**
+**[Dosly](https://github.com/kerollos0/dosly-showcase)** is a multi-tenant SaaS for marketing agencies that I designed and built alone. It has a shared inbox across WhatsApp, Messenger and Instagram, a post calendar with client approval, a client portal, and an admin console. The source is private, so the repo is a case study with architecture notes, screenshots and code excerpts.
 
-![GitHub](https://user-images.githubusercontent.com/32653576/164892058-38f79d03-b951-4e0b-8fa7-93db0504db13.png)
+## Stack
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/kerozaher_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kerozaher_" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/kerollos zaher" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="kerollos zaher" height="30" width="40" /></a>
-<a href="https://instagram.com/kero.zaher_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kero.zaher_" height="30" width="40" /></a>
-</p>
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?logo=redis&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nextjs.org/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="nextjs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+## Selected projects
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=kerollos0&show_icons=true&locale=en&layout=compact" alt="kerollos0" /></p>
+| Project | What it shows |
+| --- | --- |
+| [dosly-showcase](https://github.com/kerollos0/dosly-showcase) | Multi-tenant architecture, encrypted provider tokens, idempotent webhooks, Arabic RTL UI |
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=kerollos0&show_icons=true&locale=en" alt="kerollos0" /></p>
+## Work with me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=kerollos0&" alt="kerollos0" /></p>
+Open to senior frontend roles and freelance projects.
+
+[LinkedIn](https://www.linkedin.com/in/kerollos-zaher/) · kerozaher888@gmail.com
